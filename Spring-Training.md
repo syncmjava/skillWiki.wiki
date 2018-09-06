@@ -3,8 +3,10 @@
 * AOP
 * Spring Framework
 * spring data理解
+    1. Spring Data JPA
 * spring与Mybatis项目构建
 * spring boot理解
+* spring config
 
 ***
 
