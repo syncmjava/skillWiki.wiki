@@ -15,5 +15,17 @@
 * spring-boot
   1. spring-boot-actuator 
   2. spring-boot-loader
-
+  3. Moving to Production
+  4. Advanced Topics
+  5. Externalized Configuration
+  6. Security
+  7. Distributed Transactions with JTA
+  8. Spring Session
+  9. Monitoring and Management over JMX 
+  10. Testing Spring Boot Applications(TDD)
+  11. Unix/Linux Services
+  12. Properties and Configuration
+  13. HTTP Clients
+  14. Hot Swapping
+  15. spring-boot-starter-data-redis
 ***
