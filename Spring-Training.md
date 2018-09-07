@@ -8,7 +8,8 @@
 * spring boot理解
 * spring config理解 WebMvcConfigurer
 * spring security
-* spring MVC
+* spring MVC  
+   1. Customize ViewResolvers
 * spring @ComponentScan @Autowired
 * @Component, @Service, @Repository, @Controller, @RestController
 
