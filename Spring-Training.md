@@ -12,6 +12,7 @@
    1. Customize ViewResolvers
 * spring @ComponentScan @Autowired
 * @Component, @Service, @Repository, @Controller, @RestController
+* spring Logging
 
 ***
 * spring-boot
