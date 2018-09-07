@@ -14,7 +14,7 @@
 * spring @ComponentScan @Autowired
 * @Component, @Service, @Repository, @Controller, @RestController
 * spring Logging
-* JAXB 2理解
+* JAXB 2理解jackson, gson
 * swagger，swagger doc了解
 * Java lambda
 * spring EL了解
