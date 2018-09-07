@@ -12,6 +12,8 @@
 * spring MVC  
    1. Customize ViewResolvers
    2. DispatcherServlet理解
+   3. Interceptor
+   4. ExceptionHandler
 * spring @ComponentScan @Autowired
 * @Component, @Service, @Repository, @Controller, @RestController
 * spring Logging
