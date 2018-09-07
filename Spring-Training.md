@@ -11,6 +11,7 @@
 * spring security
 * spring MVC  
    1. Customize ViewResolvers
+   2. DispatcherServlet理解
 * spring @ComponentScan @Autowired
 * @Component, @Service, @Repository, @Controller, @RestController
 * spring Logging
