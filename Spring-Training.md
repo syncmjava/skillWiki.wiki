@@ -6,7 +6,7 @@
     1. Spring Data JPA
 * spring与Mybatis项目构建
 * spring boot理解
-* spring config使用
+* spring config理解
 * spring security
 * spring MVC
 * 
@@ -28,4 +28,5 @@
   13. HTTP Clients
   14. Hot Swapping
   15. spring-boot-starter-data-redis
+  16. spring-boot-Auto-configuration
 ***
