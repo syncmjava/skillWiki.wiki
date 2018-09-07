@@ -19,6 +19,7 @@
 * Java lambda
 * spring EL了解
 * spring batch
+* Spring AMQP
 
 ***
 * spring-boot
