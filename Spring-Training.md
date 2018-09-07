@@ -3,7 +3,8 @@
 * AOP理解 ->底层实现方法
 * Spring Framework
 * spring data理解
-    1. Spring Data JPA
+    1. Spring Data JPA ->JPA QL
+    2. Spring Data XXX
 * spring与Mybatis项目构建
 * spring boot理解
 * spring config理解 WebMvcConfigurer
@@ -15,6 +16,8 @@
 * spring Logging
 * JAXB 2理解
 * swagger，swagger doc了解
+* Java lambda
+* spring EL了解
 
 ***
 * spring-boot
