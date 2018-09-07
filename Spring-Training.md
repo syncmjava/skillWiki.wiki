@@ -9,7 +9,8 @@
 * spring config理解
 * spring security
 * spring MVC
-* 
+* spring @ComponentScan @Autowired
+* @Component, @Service, @Repository, @Controller 
 
 ***
 * spring-boot
@@ -29,4 +30,5 @@
   14. Hot Swapping
   15. spring-boot-starter-data-redis
   16. spring-boot-Auto-configuration
+  17. WebSockets
 ***
