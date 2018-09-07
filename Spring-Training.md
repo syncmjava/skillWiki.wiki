@@ -6,7 +6,7 @@
     1. Spring Data JPA
 * spring与Mybatis项目构建
 * spring boot理解
-* spring config理解
+* spring config理解 WebMvcConfigurer
 * spring security
 * spring MVC
 * spring @ComponentScan @Autowired
