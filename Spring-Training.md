@@ -4,7 +4,7 @@
 * Spring Framework
 * spring data理解
     1. Spring Data JPA ->JPA QL
-    2. Spring Data XXX
+    2. Spring Data mongodb redis
 * spring + Mybatis项目构建
 * spring boot理解
 * spring config理解 WebMvcConfigurer
