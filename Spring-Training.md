@@ -13,6 +13,7 @@
 * spring @ComponentScan @Autowired
 * @Component, @Service, @Repository, @Controller, @RestController
 * spring Logging
+* JAXB 2理解
 
 ***
 * spring-boot
