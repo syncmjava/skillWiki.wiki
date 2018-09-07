@@ -14,6 +14,7 @@
 * @Component, @Service, @Repository, @Controller, @RestController
 * spring Logging
 * JAXB 2理解
+* swagger，swagger doc了解
 
 ***
 * spring-boot
@@ -34,4 +35,5 @@
   15. spring-boot-starter-data-redis
   16. spring-boot-Auto-configuration
   17. WebSockets, Http2.0
+  18. Spring Boot SSL TLS
 ***
