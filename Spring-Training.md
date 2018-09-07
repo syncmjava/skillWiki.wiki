@@ -1,6 +1,6 @@
 * Spring framework原理特性
-* DI
-* AOP
+* DI IOC理解 ->容器底层实现方法
+* AOP理解 ->底层实现方法
 * Spring Framework
 * spring data理解
     1. Spring Data JPA
