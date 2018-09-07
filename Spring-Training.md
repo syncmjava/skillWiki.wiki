@@ -18,6 +18,7 @@
 * swagger，swagger doc了解
 * Java lambda
 * spring EL了解
+* spring batch
 
 ***
 * spring-boot
