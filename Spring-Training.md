@@ -21,6 +21,7 @@
 * spring batch
 * Spring AMQP
 * Java内存模型 jmap etc
+* maven gradle
 
 ***
 * spring-boot
