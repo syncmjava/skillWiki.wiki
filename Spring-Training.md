@@ -10,7 +10,7 @@
 * spring security
 * spring MVC
 * spring @ComponentScan @Autowired
-* @Component, @Service, @Repository, @Controller 
+* @Component, @Service, @Repository, @Controller, @RestController
 
 ***
 * spring-boot
