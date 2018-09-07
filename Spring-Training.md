@@ -5,7 +5,7 @@
 * spring data理解
     1. Spring Data JPA ->JPA QL
     2. Spring Data XXX
-* spring与Mybatis项目构建
+* spring + Mybatis项目构建
 * spring boot理解
 * spring config理解 WebMvcConfigurer
 * spring security
