@@ -20,6 +20,7 @@
 * spring EL了解
 * spring batch
 * Spring AMQP
+* Java内存模型 jmap etc
 
 ***
 * spring-boot
